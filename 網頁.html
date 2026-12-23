@@ -1,0 +1,182 @@
+<html lang="zh-TW">
+    <head>
+        <meta charset="utf-8">
+        <title>《不是很想用這個手機了》</title>
+        
+        </head>
+    <style>
+        body{
+            background-color: #39C5BB;
+            text-align: center;
+        }
+        
+       
+        .intro{
+            width: 100%;
+            aspect-ratio: 1920/1080;
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                url("intro-background.png");
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            border-radius: 10px;
+            color: white;
+            font-size:larger;
+            
+        }
+        .guide-buttons{
+            display: flexbox;
+            align-items: center;
+            /*position: fixed;*/
+        }
+        .char-buttons{
+            display: flexbox;
+            align-items: center;
+            margin: 0 auto;
+        }
+        .char{
+            display: flex;
+            align-items: center;
+            margin: 0 auto;
+            justify-content: center;
+
+            
+        }
+        .char[hidden]{
+            display: none;
+        }
+
+        .ver-words{
+            writing-mode: vertical-rl;
+            text-orientation: upright; 
+        }
+        .charint{
+            align-items: center;
+        }
+
+    </style>
+    <body>
+        <h2>快速導航</h2>
+        <nav class="guide-buttons">
+            <button onclick="tointro()">劇情簡介</button>
+            <button onclick="tochar()">出場角色</button>
+            <button onclick="toother()">其他資訊</button>
+            
+        </nav>
+        <h1>《不是很想用這個手機了》</h1>
+        <h3>第五組 朱楷令 劉定瑋 張劭安</h3>
+        <a href="https://youtu.be/iCMohtARdbc">影片連結</a>
+       
+
+        <section class="intro" id="intropos">
+            <h2>劇情簡介</h2>
+            <p>客人的手機似乎中了病毒</p>
+            <p>為了解決手機的病毒，他找了手機維修師</p>
+            <p>這種小事對他來說很好解決</p>
+            <p>然而，他發現出了問題的似乎不只是客人的手機......</p>
+        </section>
+
+        <h2 id="charpos">出場角色</h2>
+
+        <nav class="char-buttons">
+            <ul>
+                <button onclick="showchar1()">客人 (朱楷令 飾)</button>
+                <button onclick="showchar2()">手機維修店店長 (劉定瑋 飾)</button>
+                <button onclick="showchar3()">客人的朋友 (張劭安 飾)</button>
+                <button onclick="showchar4()">???</button>
+            </ul>
+        </nav>
+
+        <div id="char1" class="char">
+            <img src="char1.png" height="500px" width="300px"></img>
+            <h3 class="ver-words">「這個小小的螢幕，就是我的全部生活」</h3>
+            <div class="charint">
+                <h1>客人 (朱楷令 飾)</h1>
+                <p>天天使用手機，手機已經成為生活的一部份<br>近期被手機的病毒困擾著<br>除此之外，還討厭身材又好又帥的男人</p>
+            </div>
+            
+        </div>
+
+        <div id="char2" class="char">
+            <img src="char2.png" height="500px" width="200px"></img>
+            <h3 class="ver-words">「我們的收費標準是500元一小時」</h3>
+            <div class="charint">
+                <h1>手機維修店店長 (劉定瑋 飾)</h1>
+                <p>
+                    專業的手機維修師<br>除了手機維修，還提供手機貼膜、解鎖及代肝原神等業務<br>
+                    歡迎有意者來信詢問相關業務<br>聯絡信箱: 115405161@nccu.edu.tw<br>(只是劇情設定，請不要真的寫信)
+                </p>
+            </div>
+        </div>
+        <div id="char3" class="char">
+            <img src="char3.png" height="500px" width="330px"></img>
+            <h3 class="ver-words">「喂! ......喂!」</h3>
+            <div class="charint">
+                <h1>客人的朋友 (張劭安 飾)</h1>
+                <p>雖然台詞量堪比史派克莉莉蓋瑞聊天<br>但擁有連結時空的能力<br>似乎還能預知別人會說什麼?!<br>(人話: 剪輯、上字幕、看劇本)</p>
+            </div>
+        </div>
+        <div id="char4" class="char">
+            <img src="char4.jpg" height="300px" width="300px"></img>
+            <h3 class="ver-words">「......」</h3>
+            <div class="charint">
+                <h1>???</h1>
+                <p>曾經被觀測到，如今已不在此地<br>其樣貌及姓名似乎已經被一些人遺忘<br>(人話: 休學的組員，放上來避免有人問為什麼這組只有三個人)</p>
+            </div>
+        </div>
+
+        <p id="other">原作:</p>
+        <a href="https://www.bilibili.com/video/BV1ab4y1G7tS">【逗比的雀巢】不是很想越這個手機了</a>
+        <p>謝謝你耐心看完這個網頁，以下是彩蛋</p>
+        <a href="https://www.bilibili.com/video/BV1V1PKe3Eeu">幕後花絮</a>
+
+
+
+
+
+    </body>
+    <script>
+        console.error("你好我是彩蛋")
+        console.log("逗比的雀巢是最帥的博主")
+        document.getElementById("char2").hidden= true
+        document.getElementById("char3").hidden= true
+        document.getElementById("char4").hidden= true
+        function showchar1(){
+            document.getElementById('char1').hidden= false
+            document.getElementById("char2").hidden= true
+            document.getElementById("char3").hidden= true
+            document.getElementById("char4").hidden= true
+        }
+        function showchar2(){
+            document.getElementById('char2').hidden= false
+            document.getElementById("char1").hidden= true
+            document.getElementById("char3").hidden= true
+            document.getElementById("char4").hidden= true
+        }
+        function showchar3(){
+            document.getElementById('char3').hidden= false
+            document.getElementById("char1").hidden= true
+            document.getElementById("char2").hidden= true
+            document.getElementById("char4").hidden= true
+        }
+        function showchar4(){
+            document.getElementById('char4').hidden= false
+            document.getElementById("char1").hidden= true
+            document.getElementById("char3").hidden= true
+            document.getElementById("char2").hidden= true
+        }
+        function tointro(){
+            document.getElementById("intropos").scrollIntoView({behavior:"smooth"})
+        }
+        function tochar(){
+            document.getElementById("charpos").scrollIntoView({behavior:"smooth"})
+        }
+        function toother(){
+            document.getElementById("other").scrollIntoView({behavior:"smooth"})
+        }
+        
+       
+
+    </script>
+</html>
